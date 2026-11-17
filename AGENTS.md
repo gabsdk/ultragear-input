@@ -239,7 +239,3 @@ and the relevant checks have actual results. Report changed files, what was veri
 checks not run and remaining hardware/platform limits. Include a concrete command or short
 manual test for the user. Do not present historical test counts as a fresh run.
 
-In the Arara workspace, record changes in `ac-docs/STATUS.md` and the relevant private component
-document. Keep this repository's rules synchronized with its workspace summary without copying
-private documentation into the public project. If the user requests a complete security audit,
-agree on a private report location before writing any report into this public repository.
